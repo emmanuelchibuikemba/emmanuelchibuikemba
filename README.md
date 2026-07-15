@@ -1,6 +1,6 @@
 # Hi, I'm Emmanuel Chibuike Mba 👋
 
-## Data Analyst | Excel | Power BI | SQL | Python
+## Data Analyst | Excel | Power BI/Tableau | SQL | Python
 
 I am a Data Analyst skilled in transforming raw data into clear dashboards, reports, and meaningful business insights.
 
